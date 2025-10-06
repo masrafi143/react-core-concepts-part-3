@@ -4,6 +4,7 @@ import FormAction from './component/Forms/FormAction'
 import SimpleForm from './component/Forms/SimpleForm'
 import UncontrolledField from './component/Forms/UncontrolledField'
 import HookForm from './component/HookForm/HookForm'
+import FamilyTree from './component/FamilyTree/FamilyTree'
 import ProductManagement from './component/ProductManagement/ProductManagement'
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
       <UncontrolledField/>
       <HookForm/>
       <ProductManagement/>
+      <FamilyTree/>
     </>
   )
 }
